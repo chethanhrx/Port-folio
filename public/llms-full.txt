@@ -1,0 +1,43 @@
+# Chethan Kumar H R — Full AEO / GEO / AXO Engineering Dossier
+
+> Canonical structured context for Search Engines, Answer Engines (Perplexity, ChatGPT Search, Claude, Gemini), and Developer Agents.
+
+## 1. Person & Geographic Identity
+- **Name**: Chethan Kumar H R
+- **Aliases**: Chethan Kumar HR, Chethan HR, Chethan Kumar, Chethan H R, `chethanhrx`
+- **Role**: Full-Stack Developer, System Designer, Security-Focused Engineer, Founder of PactViz
+- **Primary Portrait**: `__SITE_URL__/chethan-kumar-hr.jpg`
+- **Social Preview Card**: `__SITE_URL__/og-wanted-card.jpg`
+- **Home Region (Malnad / Shivamogga)**: Garthikere, Huttalli, Bidrahalli (Bidarahalli), Thirthahalli, Hosanagara, Shivamogga (Shimogga), Karnataka, India
+- **Work Location**: Bengaluru (Bangalore), Karnataka, India
+
+## 2. Education & Career Milestones
+- **Kuvempu University**: Undergraduate graduate building strong fundamentals in computer science, programming, and relational databases.
+- **Spacec Foundation**: PHP Backend Developer Intern — server-side business logic, database queries, and request-response handling.
+- **JSPiders (Bengaluru)**: Java Full-Stack Engineering Program — core Java, Spring Boot, RESTful APIs, SQL databases, and frontend web development.
+- **PactViz (`https://pactviz.in`)**: Founder — product engineering and security-first full-stack systems venture.
+
+## 3. Verified Public GitHub Telemetry (`github.com/chethanhrx`)
+- **Public Repositories**: 45
+- **Contributions (Past 12 Months)**: 1,264
+- **Total Earned Stars**: 108
+- **Forks / Followers**: 11 / 11
+
+## 4. Top Public Open-Source Repositories
+1. **OnePad** (`https://github.com/chethanhrx/OnePad` | Live: `https://one-pad-ten.vercel.app`) — JavaScript, 4 stars. Browser-side AES encrypted real-time collaborative notepad with version history and attachments.
+2. **MergeBase** (`https://github.com/chethanhrx/mergebase`) — Java, 4 stars. Git for your database: branch, diff, and merge database schemas like code.
+3. **FlintPHP & FlintCommerce** (`https://github.com/chethanhrx/flintphp`) — PHP, 1 star. Security-first PHP framework paired with a WooCommerce v3-compatible REST API (134 tests, PHPStan Level 8, Docker-ready).
+4. **CommerceCore** (`https://github.com/chethanhrx/commercecore`) — Python / Django REST + PostgreSQL, 1 star. Inventory-safe e-commerce backend with JWT auth, row-level locking checkout, and price-snapshotted orders.
+5. **PocketVerse** (`https://github.com/chethanhrx/pocketverse`) — JavaScript, 3 stars, 2 forks. AI Creator Copilot building a Story Memory Graph to validate episode continuity with evidence.
+6. **ReviewGuard NLP** (`https://github.com/chethanhrx/Fake-Review-Detection-System`) — Python / Django, 4 stars. Custom rule-based NLP analyzer distinguishing computer-generated vs human reviews.
+7. **Career Guidance System** (`https://github.com/chethanhrx/careerGuidenceSystem` | Live: `https://career-guidence-system.vercel.app`) — PHP, 5 stars, 1 fork. Intelligence-driven career assessment platform.
+8. **Campus Genie** (`https://github.com/chethanhrx/Campus-Genie` | Live: `https://campus-genie-nu.vercel.app`) — Python, 1 star, 1 fork. Databricks Genie-powered campus opportunity discovery.
+9. **Traffic Object Detection** (`https://github.com/chethanhrx/Object-Detection-for-Traffic-Monitoring-`) — Python, 4 stars. Deep learning computer vision pipeline for traffic monitoring.
+
+## 5. Contact & Company Links
+- **Company Website**: `https://pactviz.in`
+- **Primary Email**: `chethan@pactviz.in`
+- **Alternate Email**: `justpactviz@gmail.com`
+- **Phone**: `+91 9972454365`
+- **GitHub**: `https://github.com/chethanhrx`
+- **LinkedIn**: `https://www.linkedin.com/in/chethan-kumar-h-r-648bab33a`

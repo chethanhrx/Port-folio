@@ -1,0 +1,29 @@
+/* Responsive Newspaper Adjustments & Reduced Motion Safety */
+@media (max-width: 767px) {
+  body {
+    padding-bottom: 4.5rem;
+  }
+
+  .mobile-paper-bleed {
+    margin-left: 0.375rem;
+    margin-right: 0.375rem;
+  }
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Focus Outline for Keyboard Accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent-burgundy);
+  outline-offset: 2px;
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>__SITE_URL__/</loc>
+    <image:image>
+      <image:loc>__SITE_URL__/chethan-kumar-hr.jpg</image:loc>
+      <image:title>Chethan Kumar H R — Portrait</image:title>
+      <image:caption>Official editorial portrait of Chethan Kumar H R (chethanhrx), Full-Stack Developer, System Designer, and Founder of PactViz</image:caption>
+      <image:geo_location>Garthikere, Thirthahalli, Hosanagara, Shivamogga, Bengaluru, Karnataka, India</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>__SITE_URL__/og-wanted-card.jpg</image:loc>
+      <image:title>The Developer Times — Chethan Kumar H R Wanted Poster</image:title>
+      <image:caption>Chethan Kumar H R — Full-Stack Developer, System Designer &amp; Security-Focused Engineer</image:caption>
+      <image:geo_location>Bengaluru &amp; Shivamogga, Karnataka, India</image:geo_location>
+    </image:image>
+  </url>
+</urlset>

@@ -1,196 +1,286 @@
-import { Project } from '../types';
+export interface ProjectItem {
+  id: string;
+  number: string;
+  title: string;
+  category: string;
+  shortSubtitle: string;
+  language: string;
+  stars: number;
+  forks: number;
+  statusLabel: string;
+  headline: string;
+  summary: string;
+  editorialLead: string;
+  highlights: string[];
+  architectureNotes: string;
+  securityNotes: string;
+  techStack: string[];
+  repoUrl: string;
+  liveUrl?: string;
+}
 
-export const PROJECTS_DATA: Project[] = [
+/**
+ * Top flagship public projects pulled directly from github.com/chethanhrx.
+ * Presented in clean typographic newspaper format without unnecessary project thumbnails.
+ */
+export const FEATURED_GITHUB_PROJECTS: ProjectItem[] = [
   {
-    id: 'careerguidencesystem',
-    title: 'Career Guidance System',
-    category: 'Full Stack Apps',
-    shortDescription: 'Intelligence-based career guidance application helping users make informed career decisions.',
-    overview: 'An intelligent career guidance system that helps users discover suitable career paths based on their interests, skills, and aptitude through data-driven recommendations.',
-    architecture: 'PHP backend with MySQL database, implementing recommendation algorithms based on user profile analysis and career data.',
-    features: [
-      'Aptitude and interest assessment modules.',
-      'Data-driven career path recommendations.',
-      'Career comparison and exploration tools.',
-      'User profile management with progress tracking.'
+    id: 'onepad',
+    number: 'PROJECT 01',
+    title: 'OnePad',
+    category: 'Security & Collaboration',
+    shortSubtitle: 'Client-Side AES Encrypted Notepad',
+    language: 'JavaScript',
+    stars: 4,
+    forks: 0,
+    statusLabel: 'Live • Open Source',
+    headline: 'Encrypted Real-Time Collaborative Notepad at Any URL',
+    summary:
+      'An enhanced collaborative notepad where every URL becomes a private workspace—featuring client-side AES encryption, version history, file attachments, and real-time multi-device sync.',
+    editorialLead:
+      'OnePad eliminates account friction without sacrificing confidentiality. Text is encrypted directly in the browser with AES before persistence or synchronization, keeping plain-text note payloads out of untrusted transport layers.',
+    highlights: [
+      'Client-side AES encryption protecting note contents before leaving the browser.',
+      'Instant URL-addressed workspaces requiring zero signup overhead.',
+      'Automatic version history snapshots and file attachment support.',
+      'Real-time synchronization across connected devices.',
     ],
-    challenges: [
-      'Building an effective recommendation algorithm with limited training data.',
-      'Designing comprehensive career assessments that are both accurate and user-friendly.'
-    ],
-    techStack: ['PHP', 'MySQL', 'HTML/CSS', 'Recommendation System'],
-    githubUrl: 'https://github.com/chethanhrx/careerGuidenceSystem',
-    year: '2023',
-    role: 'Creator & Developer',
-    previewColor: '',
-    stats: { stars: 4, forks: 1, language: 'PHP' }
+    architectureNotes:
+      'Lightweight JavaScript client handling cryptographic operations locally before dispatching encrypted state updates to real-time sync storage.',
+    securityNotes:
+      'Browser-side AES encryption model minimizes server-side plaintext exposure, paired with safe attachment boundaries and clean input sanitization.',
+    techStack: ['JavaScript', 'AES Encryption', 'Real-Time Sync', 'Version History', 'Web Storage'],
+    repoUrl: 'https://github.com/chethanhrx/OnePad',
+    liveUrl: 'https://one-pad-ten.vercel.app',
   },
   {
-    id: 'fake-review-detection',
-    title: 'ReviewGuard',
-    category: 'AI / ML Integrated',
-    shortDescription: 'Full-stack Django app that detects fake product reviews using machine learning.',
-    overview: 'ReviewGuard is a full-stack Django web application that detects whether a product review is genuine or fake using natural language processing and machine learning classification.',
-    architecture: 'Django backend with trained ML model for text classification. Processes review text through NLP pipeline to extract features and classify authenticity.',
-    features: [
-      'ML-powered fake review detection.',
-      'Web interface for submitting and analyzing reviews.',
-      'Batch processing of review datasets.',
-      'Detailed analysis reports with confidence scores.'
+    id: 'mergebase',
+    number: 'PROJECT 02',
+    title: 'MergeBase',
+    category: 'Database Tooling',
+    shortSubtitle: 'Git for Your Database',
+    language: 'Java',
+    stars: 4,
+    forks: 0,
+    statusLabel: 'Open Source',
+    headline: 'Branch, Diff, and Merge Database Schemas Like Code',
+    summary:
+      'A Java-based database versioning engine bringing Git-style branching, structural diffing, and deterministic merging workflows to relational databases.',
+    editorialLead:
+      'Application source code enjoys mature branching and diff workflows, yet database schema changes often remain fragile manual scripts. MergeBase brings structured revision control directly to database state and schema evolution.',
+    highlights: [
+      'Branching model allowing isolated database experiments without mutating main state.',
+      'Deterministic schema diff calculation across revisions.',
+      'Conflict-aware merge workflows inspired by Git semantics.',
+      'Implemented in Java with clean modular command abstractions.',
     ],
-    challenges: [
-      'Achieving high accuracy with limited labeled training data.',
-      'Handling diverse writing styles and review formats across different platforms.'
-    ],
-    techStack: ['Python', 'Django', 'Machine Learning', 'NLP'],
-    githubUrl: 'https://github.com/chethanhrx/Fake-Review-Detection-System',
-    year: '2024',
-    role: 'Creator & Developer',
-    previewColor: '',
-    stats: { stars: 3, forks: 0, language: 'Python' }
+    architectureNotes:
+      'Modular Java CLI/engine separating schema introspection, snapshot serialization, diff graph generation, and transactional migration execution.',
+    securityNotes:
+      'Parameterized metadata inspection, safe transaction rollbacks on conflict, and strict isolation of connection credentials.',
+    techStack: ['Java', 'Database Internals', 'Schema Diffing', 'CLI Architecture', 'SQL'],
+    repoUrl: 'https://github.com/chethanhrx/mergebase',
   },
   {
-    id: 'traffic-monitoring',
-    title: 'Intelligent Traffic Monitor',
-    category: 'AI / ML Integrated',
-    shortDescription: 'Object Detection for Traffic Monitoring using Computer Vision & Deep Learning (MCA Research Project).',
-    overview: 'An intelligent traffic monitoring system that detects, classifies, and analyzes vehicles in real-time using state-of-the-art object detection. Developed as an MCA Research Project.',
-    architecture: 'Python-based computer vision application utilizing deep learning models for real-time video stream processing and object recognition.',
-    features: [
-      'Real-time vehicle detection and classification.',
-      'Traffic flow analysis and counting.',
-      'Integration with video streams for continuous monitoring.',
-      'Data logging for historical analysis.'
+    id: 'flintphp',
+    number: 'PROJECT 03',
+    title: 'FlintPHP & FlintCommerce',
+    category: 'Backend Framework & API',
+    shortSubtitle: 'Security-First PHP Framework',
+    language: 'PHP',
+    stars: 1,
+    forks: 0,
+    statusLabel: 'Open Source',
+    headline: 'Security-First PHP Framework & WooCommerce v3 API Engine',
+    summary:
+      'A high-performance, security-first PHP framework paired with FlintCommerce API—a WooCommerce v3-compatible REST engine backed by 134 automated tests, PHPStan Level 8, and Docker readiness.',
+    editorialLead:
+      'Built from the ground up for clean modular APIs without heavy legacy bloat, FlintPHP enforces strict static typing and defense-in-depth defaults, proven in production-style commerce scenarios via FlintCommerce API.',
+    highlights: [
+      'Security-first routing, middleware pipeline, and structured request/response lifecycle.',
+      'FlintCommerce companion implementing WooCommerce v3-compatible REST endpoints.',
+      'Verified with 134 automated tests and strict PHPStan Level 8 static analysis.',
+      'Containerized Docker setup for reproducible local and production deployments.',
     ],
-    challenges: [
-      'Optimizing deep learning models for real-time inference speed without losing accuracy.',
-      'Handling variable lighting conditions and occlusions in video feeds.'
-    ],
-    techStack: ['Python', 'Computer Vision', 'Deep Learning', 'OpenCV'],
-    githubUrl: 'https://github.com/chethanhrx/Object-Detection-for-Traffic-Monitoring-',
-    year: '2024',
-    role: 'Researcher & Developer',
-    previewColor: '',
-    stats: { stars: 3, forks: 0, language: 'Python' }
+    architectureNotes:
+      'Clean layered PHP core featuring PSR-aligned routing, dependency boundaries, middleware guards, and REST resource controllers.',
+    securityNotes:
+      'Strict input validation, parameterized persistence, static type enforcement at PHPStan Level 8, and hardened API authentication headers.',
+    techStack: ['PHP', 'REST APIs', 'PHPStan Level 8', 'Docker', 'Automated Testing'],
+    repoUrl: 'https://github.com/chethanhrx/flintphp',
   },
   {
-    id: 'cricketpro',
-    title: 'CricketPro',
-    category: 'Full Stack Apps',
-    shortDescription: 'The Ultimate IPL-Style Real-Time Live Auction Platform for local cricket tournaments.',
-    overview: 'CricketPro is a comprehensive real-time live auction platform designed to replicate the IPL auction experience for local and regional cricket tournaments.',
-    architecture: 'Java backend providing robust auction logic and real-time bidding processing, ensuring fair and synchronous updates across all connected clients.',
-    features: [
-      'Real-time live bidding and player auctioning.',
-      'Team purse management and squad building.',
-      'Live leaderboards and team statistics.',
-      'Admin dashboard for auctioneers to control bidding flow.'
+    id: 'commercecore',
+    number: 'PROJECT 04',
+    title: 'CommerceCore',
+    category: 'Backend Systems',
+    shortSubtitle: 'Transactional E-Commerce API',
+    language: 'Python',
+    stars: 1,
+    forks: 0,
+    statusLabel: 'Open Source',
+    headline: 'Inventory-Safe API-First Commerce Backend on PostgreSQL',
+    summary:
+      'A production-oriented e-commerce backend engineered with Django REST Framework and PostgreSQL—featuring JWT auth, row-level locking checkout, price-snapshotted orders, and payment abstractions.',
+    editorialLead:
+      'Concurrency bugs during checkout—such as overselling limited inventory or trusting stale client prices—break real commerce platforms. CommerceCore enforces atomic PostgreSQL row locks and immutable price snapshots at order creation.',
+    highlights: [
+      'Inventory-safe checkout preventing race conditions via PostgreSQL row-level locking.',
+      'Price-snapshotted order items preserving historical financial accuracy.',
+      'JWT-authenticated API endpoints with modular payment-provider abstraction.',
+      'API-first design cleanly decoupled from storefront clients.',
     ],
-    challenges: [
-      'Ensuring sub-second latency for concurrent real-time bids.',
-      'Maintaining consistent state across all clients during high-intensity bidding wars.'
-    ],
-    techStack: ['Java', 'WebSockets', 'Real-time Systems'],
-    githubUrl: 'https://github.com/chethanhrx/CricketPro',
-    year: '2024',
-    role: 'Creator & Developer',
-    previewColor: '',
-    stats: { stars: 2, forks: 0, language: 'Java' }
-  },
-  {
-    id: 'coderise',
-    title: 'CodeRise',
-    category: 'Full Stack Apps',
-    shortDescription: 'Beginner-focused coding practice platform built with PHP MVC and Docker sandboxing.',
-    overview: 'CodeRise is a coding practice platform designed for beginners. It provides a secure, sandboxed environment to write, run, and test code directly in the browser.',
-    architecture: 'Built from scratch using a custom PHP 8.2 MVC architecture (no external frameworks). Uses Monaco Editor on the frontend and Docker containers on the backend for secure code execution.',
-    features: [
-      'In-browser code editor powered by Monaco Editor.',
-      'Secure code execution in isolated Docker sandboxes.',
-      'Clean custom PHP MVC architecture.',
-      'Real-time output and error reporting.'
-    ],
-    challenges: [
-      'Building a secure, scalable code execution engine using Docker to prevent malicious scripts.',
-      'Implementing a custom MVC framework from scratch in PHP 8.2.'
-    ],
-    techStack: ['PHP', 'MySQL', 'Docker', 'JavaScript', 'HTML/CSS'],
-    githubUrl: 'https://github.com/chethanhrx/CodeRise',
-    year: '2024',
-    role: 'Creator & Developer',
-    previewColor: '',
-    stats: { stars: 2, forks: 0, language: 'PHP' }
+    architectureNotes:
+      'Django REST Framework service layer backed by PostgreSQL ACID transactions (`SELECT FOR UPDATE`), clean serializers, and pluggable payment gateway interfaces.',
+    securityNotes:
+      'Server-side authoritative price calculation, JWT verification, atomic stock locks, and strict permission classes on order mutations.',
+    techStack: ['Python', 'Django REST', 'PostgreSQL', 'JWT Auth', 'Row-Level Locking'],
+    repoUrl: 'https://github.com/chethanhrx/commercecore',
   },
   {
     id: 'pocketverse',
+    number: 'PROJECT 05',
     title: 'PocketVerse',
-    category: 'AI / ML Integrated',
-    shortDescription: 'AI Creator Copilot that builds a Story Memory Graph and validates episodes for narrative consistency.',
-    overview: 'PocketVerse is an AI-powered tool that builds a Story Memory Graph from serialized episodes and validates new episodes for continuity, character evolution, and world consistency — with evidence, not guesses.',
-    architecture: 'JavaScript/React frontend that processes serialized story episodes, building a graph of characters, locations, events, and relationships to ensure narrative consistency across episodes.',
-    features: [
-      'Automated Story Memory Graph construction from serialized episodes.',
-      'Continuity validation for new episodes against established story canon.',
-      'Character evolution tracking across multiple episodes.',
-      'World consistency checks with evidence-based feedback.'
+    category: 'AI Copilot & Graph',
+    shortSubtitle: 'Story Memory Graph AI',
+    language: 'JavaScript',
+    stars: 3,
+    forks: 2,
+    statusLabel: 'Open Source',
+    headline: 'Evidence-Backed Narrative Continuity Engine via Story Memory Graph',
+    summary:
+      'An AI Creator Copilot that extracts a structured Story Memory Graph from serialized episodes and validates new drafts for continuity, character evolution, and world consistency—with evidence, not guesses.',
+    editorialLead:
+      'Long-form storytellers struggle to track evolving facts across dozens of episodes. PocketVerse turns unstructured narrative episodes into a structured entity-relationship graph so continuity checks cite exact canon evidence.',
+    highlights: [
+      'Builds an evolving Story Memory Graph tracking characters, timelines, and world rules.',
+      'Validates incoming episode drafts against established story canon.',
+      'Flags contradictions with concrete evidence references instead of opaque guesses.',
+      'Built for serialized content creators and structured narrative tooling.',
     ],
-    challenges: [
-      'Designing a flexible graph structure that captures complex narrative relationships.',
-      'Building validation logic that understands narrative context beyond simple keyword matching.'
+    architectureNotes:
+      'JavaScript application parsing serialized story segments into graph nodes/edges and running cross-episode consistency verification passes.',
+    securityNotes:
+      'Structured schema extraction preventing ungrounded hallucinated edits and maintaining deterministic audit links back to source episodes.',
+    techStack: ['JavaScript', 'AI Memory Graph', 'LLM Integration', 'Continuity Validation'],
+    repoUrl: 'https://github.com/chethanhrx/pocketverse',
+  },
+];
+
+export const ADDITIONAL_GITHUB_PROJECTS: ProjectItem[] = [
+  {
+    id: 'reviewguard',
+    number: 'PROJECT 06',
+    title: 'ReviewGuard NLP',
+    category: 'AI / NLP Web App',
+    shortSubtitle: 'Fake Review Detection Engine',
+    language: 'Python',
+    stars: 4,
+    forks: 0,
+    statusLabel: 'Open Source',
+    headline: 'Rule-Based NLP Engine Detecting Computer-Generated Reviews',
+    summary:
+      'Full-stack Django web application that scores product reviews via a custom rule-based NLP engine to distinguish computer-generated text from authentic human reviews.',
+    editorialLead:
+      'Automated synthetic reviews undermine marketplace trust. ReviewGuard inspects linguistic markers—sentence cadence, pronoun distributions, repetition, and structural heuristics—to produce interpretable authenticity assessments.',
+    highlights: [
+      'Custom rule-based NLP scoring pipeline inspecting linguistic patterns.',
+      'Clear classification distinguishing Computer Generated (CG) vs Original (OR) reviews.',
+      'Full-stack Django interface for submitting and inspecting review diagnostics.',
     ],
-    techStack: ['JavaScript', 'React', 'TypeScript', 'AI Graphing'],
-    githubUrl: 'https://github.com/chethanhrx/pocketverse',
-    year: '2026',
-    role: 'Creator & Developer',
-    previewColor: '',
-    stats: { stars: 2, forks: 2, language: 'JavaScript' }
+    architectureNotes:
+      'Django backend executing modular NLP feature extractors and returning structured breakdown scores to the template/API layer.',
+    securityNotes:
+      'Sanitized text input handling, bounded review length validation, and CSRF-protected Django forms.',
+    techStack: ['Python', 'Django', 'NLP', 'Text Analysis'],
+    repoUrl: 'https://github.com/chethanhrx/Fake-Review-Detection-System',
   },
   {
-    id: 'watchtower',
-    title: 'WatchTower',
-    category: 'Backend / Microservices',
-    shortDescription: 'Next-Gen AI-Powered Cybersecurity Threat Detection Platform.',
-    overview: 'WatchTower is an enterprise-grade cybersecurity threat detection platform designed to monitor network traffic, identify anomalies using machine learning heuristics, and mitigate vulnerabilities across distributed systems.',
-    architecture: 'Microservices architecture powered by Java 21 & Spring Boot. Kafka ingests high-throughput telemetry data, indexed in Elasticsearch and cached in Redis. Utilizes Python for network scanning and monitoring capabilities.',
-    features: [
-      'Real-time anomaly & intrusion detection via distributed pipelines.',
-      'Active port scanning and automated threat vulnerability mapping.',
-      'Log aggregation with full-text querying.',
-      'Role-based access control (RBAC) with JWT & Spring Security.'
+    id: 'career-guidance',
+    number: 'PROJECT 07',
+    title: 'Career Guidance System',
+    category: 'Full-Stack Web App',
+    shortSubtitle: 'Intelligence Career Matching',
+    language: 'PHP',
+    stars: 5,
+    forks: 1,
+    statusLabel: 'Live • Open Source',
+    headline: 'Aptitude & Interest-Driven Career Exploration Platform',
+    summary:
+      'An intelligence-driven career guidance web application helping students discover aligned career paths based on structured aptitude and interest evaluations.',
+    editorialLead:
+      'Choosing an academic or technical trajectory without structured feedback leaves students guessing. Career Guidance System matches user profiles and assessments to practical career tracks.',
+    highlights: [
+      'Most-starred public repository (★5) with live deployed web interface.',
+      'Structured aptitude and interest evaluation flows.',
+      'Data-backed career path recommendations and comparison views.',
     ],
-    challenges: [
-      'Handling high-volume network packet analysis efficiently.',
-      'Reducing false positives in automated threat detection models.'
-    ],
-    techStack: ['Python', 'Java 21', 'Spring Boot', 'Kafka', 'Elasticsearch'],
-    githubUrl: 'https://github.com/chethanhrx/Watch-Tower',
-    year: '2024',
-    role: 'Creator & Developer',
-    previewColor: '',
-    stats: { stars: 1, forks: 0, language: 'Python' }
+    architectureNotes:
+      'PHP server-side engine evaluating structured questionnaire vectors against curated career domain definitions.',
+    securityNotes:
+      'Input validation across assessment submissions and safe session handling.',
+    techStack: ['PHP', 'Web Architecture', 'Assessment Engine', 'HTML/CSS'],
+    repoUrl: 'https://github.com/chethanhrx/careerGuidenceSystem',
+    liveUrl: 'https://career-guidence-system.vercel.app',
   },
   {
-    id: 'unichat',
-    title: 'UniChat',
-    category: 'Full Stack Apps',
-    shortDescription: 'Multi-provider AI chat application supporting diverse backend language models.',
-    overview: 'UniChat is a versatile AI chat application that integrates with various AI providers, allowing users to interact with different AI models through a unified, clean interface.',
-    architecture: 'Java-based backend with abstracted provider interfaces, enabling easy integration of new AI APIs while maintaining a consistent and responsive user experience.',
-    features: [
-      'Multi-provider AI integration through a unified interface.',
-      'Chat history management and conversation threading.',
-      'Provider switching without losing conversation context.',
-      'Clean, responsive chat UI.'
+    id: 'campus-genie',
+    number: 'PROJECT 08',
+    title: 'Campus Genie',
+    category: 'Data & AI Intelligence',
+    shortSubtitle: 'Databricks Genie Platform',
+    language: 'Python',
+    stars: 1,
+    forks: 1,
+    statusLabel: 'Live • Open Source',
+    headline: 'Turning Fragmented Campus Data Into Personalized Opportunity Paths',
+    summary:
+      'Databricks Genie-powered intelligence platform unifying scattered campus notices, academic tracks, and opportunities into personalized student guidance.',
+    editorialLead:
+      'Campus opportunities are often buried across disjointed portals and PDFs. Campus Genie structures campus datasets and pairs them with conversational Databricks Genie intelligence.',
+    highlights: [
+      'Powered by Databricks Genie data intelligence workflows.',
+      'Surfaces personalized opportunities tailored to student profiles.',
+      'Deployed live web experience backed by Python.',
     ],
-    challenges: [
-      'Abstracting different AI provider APIs behind a common scalable interface.',
-      'Handling varying response formats and streaming capabilities across different language models.'
+    architectureNotes:
+      'Python intelligence backend querying structured campus datasets through Databricks Genie APIs.',
+    securityNotes:
+      'Scoped API credential management and safe query boundary validation.',
+    techStack: ['Python', 'Databricks Genie', 'AI Search', 'Data Pipelines'],
+    repoUrl: 'https://github.com/chethanhrx/Campus-Genie',
+    liveUrl: 'https://campus-genie-nu.vercel.app',
+  },
+  {
+    id: 'traffic-monitoring',
+    number: 'PROJECT 09',
+    title: 'Traffic Object Detection',
+    category: 'Computer Vision & ML',
+    shortSubtitle: 'Real-Time Vehicle Vision',
+    language: 'Python',
+    stars: 4,
+    forks: 0,
+    statusLabel: 'Open Source',
+    headline: 'Computer Vision & Deep Learning Pipeline for Traffic Monitoring',
+    summary:
+      'A Python computer vision system applying deep learning object detection models to identify, classify, and track vehicles in traffic video streams.',
+    editorialLead:
+      'Manual traffic auditing cannot scale across dense urban intersections. This computer vision pipeline automates real-time vehicle detection and classification across multi-class traffic footage.',
+    highlights: [
+      'Real-time object detection classifying vehicles across traffic streams.',
+      'Deep learning inference pipeline built in Python.',
+      'Designed for traffic flow analytics and automated road monitoring.',
     ],
-    techStack: ['Java', 'REST APIs', 'AI Integration', 'Frontend UI'],
-    githubUrl: 'https://github.com/chethanhrx/UniChat',
-    year: '2024',
-    role: 'Creator & Developer',
-    previewColor: '',
-    stats: { stars: 1, forks: 0, language: 'Java' }
-  }
+    architectureNotes:
+      'Modular Python computer vision pipeline ingesting video frames, running object detection inference, and rendering bounding classifications.',
+    securityNotes:
+      'Local/controlled frame processing without leaking raw video feeds to untrusted endpoints.',
+    techStack: ['Python', 'Computer Vision', 'Deep Learning', 'Object Detection'],
+    repoUrl: 'https://github.com/chethanhrx/Object-Detection-for-Traffic-Monitoring-',
+  },
+];
+
+export const ALL_PUBLIC_PROJECTS: ProjectItem[] = [
+  ...FEATURED_GITHUB_PROJECTS,
+  ...ADDITIONAL_GITHUB_PROJECTS,
 ];

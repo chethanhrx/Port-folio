@@ -1,0 +1,5 @@
+Contact: mailto:chethan@pactviz.in
+Contact: mailto:justpactviz@gmail.com
+Canonical: __SITE_URL__/.well-known/security.txt
+Preferred-Languages: en
+Policy: __SITE_URL__/#engineering-focus

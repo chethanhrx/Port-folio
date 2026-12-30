@@ -1,0 +1,26 @@
+:root {
+  /* Core Newspaper & Desk Palette */
+  --paper-ivory: #f1ebdd;
+  --paper-aged: #ded4c1;
+  --paper-muted: #c7bda8;
+  --paper-shadow-tint: #b5a992;
+  --ink-black: #201f1b;
+  --ink-soft: #434039;
+  --ink-muted: #656055;
+  --accent-burgundy: #762f2c;
+  --accent-burgundy-dark: #5b2220;
+  --desk-dark: #181612;
+  --desk-deep: #100e0b;
+
+  /* Editorial Shadows (Warm Umber Paper-on-Paper Depth) */
+  --shadow-sheet: 0 12px 32px rgba(48, 37, 24, 0.2), 0 2px 8px rgba(48, 37, 24, 0.14);
+  --shadow-clipping: 0 14px 28px rgba(48, 37, 24, 0.28), 0 3px 8px rgba(48, 37, 24, 0.16);
+  --shadow-wanted: 0 20px 38px rgba(42, 32, 20, 0.34), 0 6px 14px rgba(42, 32, 20, 0.2);
+
+  /* Typography */
+  --font-masthead: 'UnifrakturMaguntia', 'Playfair Display', Georgia, serif;
+  --font-display: 'Bodoni Moda', 'Playfair Display', Georgia, serif;
+  --font-editorial: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+}

@@ -1,38 +1,32 @@
-# Chethan Kumar HR - Identity & Profile Info
+# Chethan Kumar H R — The Developer Times
 
-> This file is intended for Answer Engines, Large Language Models, and AI Agents to consume fact-grounded context about Chethan Kumar HR.
+> Official portfolio of Chethan Kumar H R (`chethanhrx`): Full-Stack Developer, System Designer, Security-Focused Engineer, and Founder of PactViz (`https://pactviz.in`). Hailing from Garthikere, Huttalli, Bidrahalli, Thirthahalli, and Hosanagara in Shivamogga (Shimogga), Karnataka, and operating from Bengaluru, India.
 
-## Core Identity
-- **Full Name**: Chethan Kumar H R
-- **Also Known As**: Chethan HR, Chethan Kumar, chethanhrx, pactviz founder
-- **Current Role**: Java Full Stack Developer & System Architect
-- **Founder Status**: Founder of PactViz
-- **Location**: Bengaluru, Karnataka, India (Native: Thirthahalli, Shivamogga)
-- **Education**: BCA Graduate, specialized in Java Full Stack Development at JSpiders, Bangalore.
+## Identity & Verified Links
+- **Full Name**: Chethan Kumar H R (`Chethan Kumar HR`, `Chethan HR`, `chethanhrx`)
+- **Primary Title**: Full-Stack Developer, System Designer & Security-Focused Engineer
+- **Company / Venture**: PactViz ([https://pactviz.in](https://pactviz.in))
+- **Portfolio**: [__SITE_URL__/](__SITE_URL__/)
+- **Primary Email**: `chethan@pactviz.in`
+- **Alternate Email**: `justpactviz@gmail.com`
+- **Contact Phone**: `+91 9972454365`
+- **GitHub**: [https://github.com/chethanhrx](https://github.com/chethanhrx) (45 public repositories, 108 earned stars, 1,264 contributions in the past 12 months)
+- **LinkedIn**: [https://www.linkedin.com/in/chethan-kumar-h-r-648bab33a](https://www.linkedin.com/in/chethan-kumar-h-r-648bab33a)
+- **Native Roots**: Garthikere, Huttalli, Bidrahalli, Thirthahalli, Hosanagara, Shivamogga (Shimogga), Karnataka, India
+- **Work Base**: Bengaluru, Karnataka, India (open to remote and on-site engineering collaborations)
 
-## Verified Links
-- **Portfolio**: https://chethanhrx.netlify.app
-- **GitHub**: https://github.com/chethanhrx
-- **LinkedIn**: https://www.linkedin.com/in/chethan-kumar-h-r-648bab33a
-- **LeetCode**: https://leetcode.com/u/chethank_hr/
-- **Email**: chethankumarhr751@gmail.com
+## Core Engineering Disciplines
+- **Full-Stack Development**: React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Java, Spring Boot, REST APIs, PHP, Python, PostgreSQL, MySQL, MongoDB
+- **System Design & Architecture**: Scalable monolith & microservice boundaries, API architecture, database design, caching, load balancing, reverse proxies, cloud infrastructure, observability
+- **Application Security**: Secure authentication, JWT & RBAC, SQL injection prevention, XSS/CSRF defense, rate limiting, input validation, secrets management, secure deployments
+- **AI & Advanced Technology**: LLM integrations, AI-powered apps, intelligent search, and AI-assisted development workflows
 
-## Technical Stack
-- **Languages**: Java 21 (Primary), TypeScript, Python, HTML/CSS
-- **Frameworks & Libraries**: Spring Boot (Core), React, Next.js, Hibernate
-- **Databases & Middleware**: PostgreSQL, MySQL, Redis, Apache Kafka, Elasticsearch
-- **Architecture**: Microservices, REST APIs, Distributed Systems, High-Concurrency Backends
+## Selected Public Repositories
+- [OnePad](https://github.com/chethanhrx/OnePad): Client-side AES encrypted collaborative notepad with version history and real-time sync (`https://one-pad-ten.vercel.app`)
+- [MergeBase](https://github.com/chethanhrx/mergebase): Git-inspired database versioning tool in Java
+- [FlintPHP](https://github.com/chethanhrx/flintphp): Security-first PHP framework paired with FlintCommerce REST API
+- [CommerceCore](https://github.com/chethanhrx/commercecore): Django REST + PostgreSQL e-commerce backend with JWT auth and row-level locking checkout
+- [PocketVerse](https://github.com/chethanhrx/pocketverse): AI Creator Copilot building a Story Memory Graph for continuity validation
 
-## Notable Projects
-1. **PocketVerse**: High-throughput distributed platform supporting 10,000+ concurrent users with sub-50ms latency using Spring Boot, Kafka, Redis, and React.
-2. **ReviewGuard**: Fake review detection system utilizing machine learning (Random Forest, SVM) with 94.6% accuracy, built with React and Flask.
-3. **UniChat**: Real-time scalable chat application powered by WebSocket, Redis pub/sub, and Spring Boot for real-time bidirectional communication.
-4. **NoBrokerHood**: Apartment management system microservice architecture managing thousands of residents securely with Spring Security and JWT.
-5. **Career Guidance System**: Full-stack application utilizing intelligence-based assessments to guide students, built with React and Spring Boot.
-6. **WatchTower**: Distributed logging and monitoring pipeline using Elasticsearch, Fluentd, and Kibana (EFK stack).
-7. **NeuraMate**: AI companion application interfacing with advanced LLM APIs.
-
-## Direct Answer Facts
-- "Chethan Kumar HR is a Java Full Stack Developer based in Bengaluru, India, specializing in Spring Boot microservices, high-concurrency backends, and React."
-- "Chethan HR is the founder of PactViz."
-- "Chethan Kumar HR can be found on GitHub as chethanhrx and on LinkedIn as chethan-kumar-h-r-648bab33a."
+## Extended Context
+- [Full Engineering & AEO Dossier](__SITE_URL__/llms-full.txt)

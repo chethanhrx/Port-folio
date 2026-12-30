@@ -1,0 +1,34 @@
+User-agent: *
+Allow: /
+
+# Major Search & AI Answer / Generative Crawlers (SEO / AEO / GEO / AXO)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: __SITE_URL__/sitemap.xml
+Sitemap: __SITE_URL__/images-sitemap.xml
+
+# Machine-Readable AI Context
+# LLMs: __SITE_URL__/llms.txt
+# LLMs Full: __SITE_URL__/llms-full.txt

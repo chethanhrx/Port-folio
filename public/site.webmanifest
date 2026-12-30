@@ -1,0 +1,21 @@
+{
+  "name": "The Developer Times — Chethan Kumar H R",
+  "short_name": "Developer Times",
+  "description": "Portfolio of Chethan Kumar H R — Full-Stack Developer, System Designer, Security-Focused Engineer & Founder of PactViz (pactviz.in).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F1EBDD",
+  "theme_color": "#762F2C",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
