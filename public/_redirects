@@ -1,5 +1,1 @@
-# Legacy image path redirects for Google Images continuity
-/chethanimage.jpg  /chethan-kumar-hr.jpg  301!
-
-# SPA fallback routing
-/*  /index.html  200
+/chethanimage.jpg /chethan-kumar-hr.jpg 301
